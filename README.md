@@ -11,6 +11,7 @@ The NIFTY50 historical stock market dataset was used for this analysis.
 ## 2. Dataset Information
 
 - Dataset: NIFTY50_all.csv
+https://www.kaggle.com/datasets/rohanrao/nifty50-stock-market-data?utm_source=chatgpt.com
 - Total rows: 235,192
 - Numerical columns: 12
 - Total numerical cells: 2,822,304
