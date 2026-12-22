@@ -1,7 +1,0 @@
-{
-    "total_test_vectors": 9,
-    "passed": 9,
-    "failed": 0,
-    "status": "PASS",
-    "validated_against": "Official Gole Core JavaScript test vectors"
-}
